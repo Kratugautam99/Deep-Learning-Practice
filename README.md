@@ -12,7 +12,8 @@
 - [📁 Repository Structure](#-repository-structure)  
 - [🚀 Getting Started](#-getting-started)  
 - [⚙️ Usage](#-usage)  
-- [🤝 Contributing](#-contributing)  
+- [🤝 Contributing](#-contributing)
+- [📄 Certificate](#-certification)  
 - [📄 License](#-license)  
 
 ---
@@ -104,6 +105,13 @@ Contributions, issue reports, and pull requests are welcome! To contribute:
 4. Push and open a Pull Request  
 
 Please follow the [Code of Conduct](https://opensource.org/code-of-conduct).
+
+---
+<a id="-certification"></a>
+## ©️ Certificate
+
+![DL Certificate](https://github.com/Kratugautam99/Wisdom-Primary-Repo/blob/main/Certifications/Images/Deep_Learning_with_Tensorflow.jpg)
+
 
 ---
 ## 📄 License
